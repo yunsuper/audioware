@@ -21,7 +21,7 @@ audioware-bank = { path = "crates/bank" }
 either = "1.15.0"
 glam = "0.33.0"
 humantime = "2.3"
-kira = { git = "https://github.com/Roms1383/kira", rev = "10e78eea757d564530c6d04d8d98849650b94862", features = ["serde"] }
+kira = { git = "https://github.com/yunsuper/kira", rev = "fdb77ebc3ca9afe67a4534e08d800eb70fe942e4", features = ["serde"] }
 rayon = "1.11"
 red4ext-rs = { git = "https://github.com/jac3km4/red4ext-rs", rev = "3361d4067fdde01e4bff93a9eced6fff422a4698" }
 serde = "1.0"
